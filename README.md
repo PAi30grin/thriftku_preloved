@@ -17,12 +17,8 @@ Tugas UAS: WEB 2
 
 ## Instalasi Lokal (XAMPP / Laragon)
 
-1. Clone/copy folder project ini ke `htdocs` (XAMPP) atau `www` (Laragon).
-2. Buat database dengan cara **import** file `database/schema.sql` melalui phpMyAdmin, atau via CLI:
-   ```
-   mysql -u root -p < database/schema.sql
-   ```
-   Perintah ini otomatis membuat database `thriftku` beserta tabel dan data sampel.
+1. Clone/copy folder project ini ke `www` (Laragon).
+2. Buat database dengan cara **import** file `database/schema.sql` melalui phpMyAdmin (import)
 3. Sesuaikan koneksi database di `config/config.php` jika perlu (default: host `localhost`, user `root`, password kosong).
 4. Sesuaikan `BASE_URL` di `config/config.php`:
    - Jika akses via `http://localhost/thriftku/public` → `define('BASE_URL', '/thriftku/public');`
