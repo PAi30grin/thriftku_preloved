@@ -11,6 +11,7 @@ class ListingController extends Controller
     {
         $this->listingModel = new Listing();
         $this->kategoriModel = new Kategori();
+
     }
 
     public function home(): void
