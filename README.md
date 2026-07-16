@@ -51,7 +51,6 @@ thriftku/
 ├── database/schema.sql      # Skema + data sampel
 ├── config/config.php        # Konfigurasi DB & aplikasi
 └── README.md
-```
 
 Nama | NIM
 Muhammad Shafa'i | 24042231059
